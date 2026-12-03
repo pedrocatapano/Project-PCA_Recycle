@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Início | Recicla.Rio</title>
     <link type="text/css" rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="./style/layout.css">
 </head>
 <body>
     <header class="menu__pai">
         <h1 class="menu__logo">RECICLA<strong>.RIO</strong></h1>
-        <nav class="menu__navegador">
-            <a class="menu__click" href="index.html">Home</a>
+        <nav class="menu__navegador" aria-label="Navegação principal">
+            <a class="menu__click" href="index.html" aria-current="page">Início</a>
             <a class="menu__click" href="about.html">Sobre</a>
             <a class="menu__click" href="colect.html">Coleta</a>
             <a class="menu__click" href="contact.html">Contato</a>
@@ -19,10 +20,10 @@
     <main>
         <div class="sessao__2">
             <div class="linha__2">
-                <a class="linha2__botao1">
+                <div class="linha2__botao1">
                     <p> Lista de resíduos </p>
                     <h1> Recicláveis</h1>
-                </a>
+                </div>
                 <div class="linha2__botao2">
                     <p> Lista de resíduos </p>
                     <h1> Comuns</h1>
@@ -33,26 +34,26 @@
                 </div>
             </div>
             <div class="linha__1">
-                <div class="linha1__botao3">
+                <a href="./about.html" class="linha1__botao3">
                     <h1>Aprenda a Reciclar</h1>
                     <h2>Faça sua parte!</h2>
-                    <img src="./img/aprenda-reciclar.jpg" alt="icone">
-                </div>
+                    <img src="./img/aprenda-reciclar.jpg" alt="">
+                </a>
                 <a href="./colect.html" class="linha1__botao1">
                     <h1>Pontos de Coleta</h1>
-                    <p>Encontre os pontos de coletas de recicláveis e reíduos especiais</p>
-                    <img src="./img/mapa1.jpg" alt="icone">
+                    <p>Conheça os pontos de coleta do levantamento acadêmico.</p>
+                    <img src="./img/mapa1.jpg" alt="">
                 </a>
-                <a href="./contact.html" class="linha1__botao2">
+                <a href="./about.html" class="linha1__botao2">
                     <h1>Conheça o RECICLA.Rio</h1>
-                    <img src="./img/recicla_predios_condominios.jpg" alt="icone">
+                    <img src="./img/recicla_predios_condominios.jpg" alt="">
                 </a>
             </div>
         </div>
     </main>
     <footer>
 
-    </footer>   
-    
+    </footer>
+
 </body>
 </html>
