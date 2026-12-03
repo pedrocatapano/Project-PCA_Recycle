@@ -1,59 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Início | Recicla.Rio</title>
-    <link type="text/css" rel="stylesheet" href="./style/style.css">
-    <link rel="stylesheet" href="./style/layout.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Orientações sobre resíduos e pontos de coleta na Grande Rio.">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>Início | Recicla.Rio</title>
+  <link rel="stylesheet" href="./style/layout.css">
 </head>
 <body>
-    <header class="menu__pai">
-        <h1 class="menu__logo">RECICLA<strong>.RIO</strong></h1>
-        <nav class="menu__navegador" aria-label="Navegação principal">
-            <a class="menu__click" href="index.html" aria-current="page">Início</a>
-            <a class="menu__click" href="about.html">Sobre</a>
-            <a class="menu__click" href="colect.html">Coleta</a>
-            <a class="menu__click" href="contact.html">Contato</a>
-        </nav>
-    </header>
-    <main>
-        <div class="sessao__2">
-            <div class="linha__2">
-                <div class="linha2__botao1">
-                    <p> Lista de resíduos </p>
-                    <h1> Recicláveis</h1>
-                </div>
-                <div class="linha2__botao2">
-                    <p> Lista de resíduos </p>
-                    <h1> Comuns</h1>
-                </div>
-                <div class="linha2__botao3">
-                    <p> Lista de resíduos </p>
-                    <h1> Especiais</h1>
-                </div>
-            </div>
-            <div class="linha__1">
-                <a href="./about.html" class="linha1__botao3">
-                    <h1>Aprenda a Reciclar</h1>
-                    <h2>Faça sua parte!</h2>
-                    <img src="./img/aprenda-reciclar.jpg" alt="">
-                </a>
-                <a href="./colect.html" class="linha1__botao1">
-                    <h1>Pontos de Coleta</h1>
-                    <p>Conheça os pontos de coleta do levantamento acadêmico.</p>
-                    <img src="./img/mapa1.jpg" alt="">
-                </a>
-                <a href="./about.html" class="linha1__botao2">
-                    <h1>Conheça o RECICLA.Rio</h1>
-                    <img src="./img/recicla_predios_condominios.jpg" alt="">
-                </a>
-            </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html" aria-label="Recicla.Rio, página inicial"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 4c0 8-4 13-10 13a5 5 0 0 1-5-5c0-6 6-8 15-8Z"/><path d="M5 20c2-5 5-8 10-11"/></svg></span><span>Recicla<span class="brand-accent">.Rio</span></span></a>
+      <nav aria-label="Navegação principal"><a href="./index.html" aria-current="page">Início</a><a href="./about.html">Sobre</a><a href="./colect.html">Coleta</a><a href="./contact.html">Contato</a></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="wrap hero-shell">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Reciclagem na Grande Rio</p>
+          <h1>Separe melhor.<br>Descarte certo.</h1>
+          <p class="lead">Aprenda a separar os resíduos do dia a dia e encontre lugares para entregar materiais recicláveis.</p>
+          <div class="actions">
+            <a class="button button-bright" href="./colect.html">Ver pontos de coleta <span aria-hidden="true">↗</span></a>
+            <a class="hero-link" href="./about.html">Aprender a reciclar <span aria-hidden="true">→</span></a>
+          </div>
         </div>
-    </main>
-    <footer>
-
-    </footer>
-
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 250 250" fill="none"><circle cx="125" cy="125" r="91"/><circle cx="125" cy="125" r="117"/><path d="M125 8v234M8 125h234M42 42l166 166M208 42 42 208"/><circle cx="125" cy="125" r="76" class="hero-art-fill"/></svg>
+          <span>♻</span>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" aria-labelledby="categories-title">
+      <p class="kicker">Antes de descartar</p>
+      <h2 id="categories-title">Qual é o tipo de resíduo?</h2>
+      <div class="cards categories">
+        <article class="tile"><p class="chip">01</p><h3>Recicláveis</h3><p>Papel, metal, plástico e vidro. Separe os materiais limpos e secos.</p></article>
+        <article class="tile"><p class="chip">02</p><h3>Comuns</h3><p>Resíduos que não podem ir para a coleta de recicláveis, como papel higiênico usado.</p></article>
+        <article class="tile"><p class="chip">03</p><h3>Especiais</h3><p>Pilhas, baterias e eletrônicos exigem pontos que aceitem esses materiais.</p></article>
+      </div>
+    </section>
+    <section class="wrap section resources" aria-label="Explore o Recicla.Rio">
+      <a href="./about.html">
+        <img src="./img/aprenda-reciclar.jpg" alt="" loading="lazy">
+        <div><p class="kicker">Guia de reciclagem</p><h2>Repense seus hábitos</h2><span>Ver orientações <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a href="./colect.html">
+        <img src="./img/mapa1.jpg" alt="" loading="lazy">
+        <div><p class="kicker">Onde descartar</p><h2>Pontos de coleta</h2><span>Ver lista <span aria-hidden="true">→</span></span></div>
+      </a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 4c0 8-4 13-10 13a5 5 0 0 1-5-5c0-6 6-8 15-8Z"/><path d="M5 20c2-5 5-8 10-11"/></svg></span><span>Recicla<span class="brand-accent">.Rio</span></span></a>
+      <p>Orientação para separar e descartar resíduos na Grande Rio.</p>
+    </div>
+  </footer>
 </body>
 </html>

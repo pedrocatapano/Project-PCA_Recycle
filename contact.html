@@ -1,39 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato | Recicla.Rio</title>
-    <link  type="text/css" rel="stylesheet" href="./style/contact.css">
-    <link rel="stylesheet" href="./style/layout.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração de contato do Recicla.Rio.">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>Contato | Recicla.Rio</title>
+  <link rel="stylesheet" href="./style/layout.css">
 </head>
 <body>
-    <header class="menu__pai">
-        <h1 class="menu__logo">RECICLA<strong>.RIO</strong></h1>
-        <nav class="menu__navegador" aria-label="Navegação principal">
-            <a class="menu__click" href="index.html">Início</a>
-            <a class="menu__click" href="about.html">Sobre</a>
-            <a class="menu__click" href="colect.html">Coleta</a>
-            <a class="menu__click" href="contact.html" aria-current="page">Contato</a>
-        </nav>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html" aria-label="Recicla.Rio, página inicial"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 4c0 8-4 13-10 13a5 5 0 0 1-5-5c0-6 6-8 15-8Z"/><path d="M5 20c2-5 5-8 10-11"/></svg></span><span>Recicla<span class="brand-accent">.Rio</span></span></a>
+      <nav aria-label="Navegação principal"><a href="./index.html">Início</a><a href="./about.html">Sobre</a><a href="./colect.html">Coleta</a><a href="./contact.html" aria-current="page">Contato</a></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <header class="page-banner wrap">
+      <p class="kicker">Contato</p>
+      <h1>Fale com o Recicla.Rio</h1>
+      <p class="lead">Experimente a interface de contato abaixo. O formulário funciona apenas como demonstração.</p>
     </header>
-    <main>
-        <h1>Contato</h1>
-        <form class="balao" id="contact-form" aria-describedby="demo-note">
-            <p id="demo-note">Formulário demonstrativo. Use dados fictícios: nenhuma mensagem será enviada.</p>
-            <label for="nome">Nome:</label>
-            <input type="text" id="nome" required>
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" required>
-
-            <label for="mensagem">Mensagem:</label>
-            <textarea id="mensagem" rows="4" required></textarea>
-
-            <input type="submit" value="Simular envio" disabled>
-            <p id="contact-status" role="status"></p>
-        </form>
-        <script src="./src/Contato.js"></script>
-    </main>
+    <div class="wrap section contact-layout">
+      <form class="tile contact-form" id="contact-form" aria-describedby="demo-note">
+        <p id="demo-note" class="notice">Use dados fictícios. Nenhuma mensagem será enviada ou armazenada.</p>
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" autocomplete="off" required>
+        <label for="email">E-mail</label>
+        <input id="email" type="email" autocomplete="off" required>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="5" required></textarea>
+        <input class="button" type="submit" value="Simular envio" disabled>
+        <p id="contact-status" role="status"></p>
+      </form>
+    </div>
+    <script src="./src/Contato.js" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 4c0 8-4 13-10 13a5 5 0 0 1-5-5c0-6 6-8 15-8Z"/><path d="M5 20c2-5 5-8 10-11"/></svg></span><span>Recicla<span class="brand-accent">.Rio</span></span></a>
+      <p>Orientação para separar e descartar resíduos na Grande Rio.</p>
+    </div>
+  </footer>
 </body>
 </html>
